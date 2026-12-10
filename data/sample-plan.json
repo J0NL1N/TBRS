@@ -1,0 +1,10 @@
+[
+  {"lab": "NR-AP-102", "bench": "EGR-2", "program": "SIAW", "effort": "Software version 6.0 integration", "startDay": -20, "endDay": 55, "status": "planned", "notes": "Skinned UUT needed full time"},
+  {"lab": "NR-AP-102", "bench": "EGR-2", "program": "AARGM-ER", "effort": "Captive carry prep", "startDay": 40, "endDay": 75, "status": "tentative", "notes": "Depends on SW6 drop date"},
+  {"lab": "NR-SIAW-COLL", "bench": "Bench 2", "program": "SIAW", "effort": "Software version 6.1 dry runs", "startDay": 30, "endDay": 100, "status": "planned", "notes": null},
+  {"lab": "AARGM-ER", "bench": "Bench 3", "program": "AARGM-ER", "effort": "SW6 regression campaign", "startDay": 10, "endDay": 90, "status": "planned", "notes": "Runs on EMD and SW6 baselines"},
+  {"lab": "AARGM-ER", "bench": "Bench 1", "program": "AARGM-ER", "effort": "EMD qualification", "startDay": -5, "endDay": 35, "status": "tentative", "notes": null},
+  {"lab": "ENGINEERING", "bench": "Bench 360", "program": "SIAW", "effort": "GS/CS spread checkout", "startDay": 60, "endDay": 120, "status": "planned", "notes": null},
+  {"lab": "INTL", "bench": "Bench C", "program": "INTL", "effort": "GIE station upgrade", "startDay": 20, "endDay": 50, "status": "tentative", "notes": "Vendor visit to be confirmed"},
+  {"lab": "WOSA", "bench": "Lab Bench 1", "program": "WOSA", "effort": "CSIF CCA bring-up", "startDay": 0, "endDay": 140, "status": "planned", "notes": null}
+]

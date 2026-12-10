@@ -1,0 +1,379 @@
+{
+  "defaults": {
+    "timezone": "America/Los_Angeles",
+    "slotMinutes": 30,
+    "settings": {
+      "minDurationMinutes": 30,
+      "maxDurationMinutes": 1440,
+      "maxAdvanceDays": 30,
+      "maxActiveBookingsPerEmail": 5
+    }
+  },
+  "programs": [
+    {
+      "code": "SIAW",
+      "name": "SiAW"
+    },
+    {
+      "code": "AARGM-ER",
+      "name": "AARGM-ER"
+    },
+    {
+      "code": "INTL",
+      "name": "International"
+    },
+    {
+      "code": "WOSA",
+      "name": "WOSA"
+    },
+    {
+      "code": "OTHER",
+      "name": "Other"
+    }
+  ],
+  "labs": [
+    {
+      "code": "NR-SIAW-COLL",
+      "name": "NR SiAW COLL",
+      "benches": [
+        {
+          "name": "Bench 1",
+          "configuration": "PL Bench"
+        },
+        {
+          "name": "Bench 2",
+          "configuration": "PL Bench"
+        },
+        {
+          "name": "Bench 3",
+          "configuration": "PL Bench"
+        },
+        {
+          "name": "Bench 4",
+          "configuration": "SW Workstation"
+        },
+        {
+          "name": "Bench 5",
+          "configuration": "Spread"
+        },
+        {
+          "name": "Bench 6",
+          "configuration": "Spread"
+        },
+        {
+          "name": "Bench 7",
+          "configuration": "WSS-01 – Skinned UUT"
+        },
+        {
+          "name": "Bench 8",
+          "configuration": "Spread / NGPCN Conversion"
+        }
+      ]
+    },
+    {
+      "code": "NR-AP-102",
+      "name": "NR AP 102",
+      "benches": [
+        {
+          "name": "EGR-1",
+          "configuration": "DVT-UUT"
+        },
+        {
+          "name": "EGR-2",
+          "configuration": "WSS-02 – Skinned UUT"
+        },
+        {
+          "name": "TAC-1",
+          "configuration": "Spread"
+        },
+        {
+          "name": "TAC-2",
+          "configuration": "B-HIL"
+        }
+      ]
+    },
+    {
+      "code": "NR-AP-104",
+      "name": "NR AP 104",
+      "benches": [
+        {
+          "name": "104A",
+          "configuration": "Spread"
+        },
+        {
+          "name": "104B",
+          "configuration": "Spread"
+        },
+        {
+          "name": "104C",
+          "configuration": "Spread"
+        },
+        {
+          "name": "104D",
+          "configuration": "Spread"
+        }
+      ]
+    },
+    {
+      "code": "BALTIMORE",
+      "name": "Baltimore",
+      "timezone": "America/New_York",
+      "benches": [
+        {
+          "name": "FSR6",
+          "configuration": "CTC-0.5B UUT"
+        },
+        {
+          "name": "ARK-78A",
+          "configuration": "Spread"
+        },
+        {
+          "name": "ARK-78B",
+          "configuration": "GP SSE"
+        },
+        {
+          "name": "ARK-78C",
+          "configuration": "GP-SSE"
+        }
+      ]
+    },
+    {
+      "code": "SW2",
+      "name": "SW2 Lab",
+      "benches": [
+        {
+          "name": "Bench A",
+          "configuration": "Short-round"
+        },
+        {
+          "name": "Bench B",
+          "configuration": "Short-round"
+        }
+      ]
+    },
+    {
+      "code": "AARGM-ER",
+      "name": "AARGM ER Lab",
+      "benches": [
+        {
+          "name": "Bench 1",
+          "configuration": "Spread CS or Short-round",
+          "baselines": [
+            "EMD",
+            "SW5"
+          ]
+        },
+        {
+          "name": "Bench 2",
+          "configuration": "Spread CS or Short-round",
+          "baselines": [
+            "EMD",
+            "SW5"
+          ]
+        },
+        {
+          "name": "Bench 3",
+          "configuration": "Spread CS or Short-round",
+          "baselines": [
+            "EMD",
+            "SW5",
+            "SW6"
+          ]
+        },
+        {
+          "name": "Bench 4",
+          "configuration": "GP Card Spread",
+          "baselines": [
+            "SW6"
+          ]
+        },
+        {
+          "name": "Bench 406",
+          "configuration": "GP Card Spread",
+          "baselines": [
+            "SW6",
+            "SiAW"
+          ]
+        },
+        {
+          "name": "Bench 404",
+          "configuration": "A2/DRFP Test Adapter"
+        },
+        {
+          "name": "Bench 415",
+          "configuration": "A2/DRFP Test Adapter"
+        }
+      ]
+    },
+    {
+      "code": "ENGINEERING",
+      "name": "Engineering Lab",
+      "benches": [
+        {
+          "name": "Bench 319",
+          "configuration": "A1/MMW Test Adapter"
+        },
+        {
+          "name": "Bench 365",
+          "configuration": "DRFP/A2 Test Adapter"
+        },
+        {
+          "name": "Bench 360",
+          "configuration": "Full GS and CS Spread Bench",
+          "baselines": [
+            "SW5",
+            "SW6"
+          ]
+        },
+        {
+          "name": "Bench 359",
+          "configuration": "Full GS and CS Spread Bench",
+          "baselines": [
+            "Baseline"
+          ]
+        },
+        {
+          "name": "Bench 366",
+          "configuration": "Partial GS and CS Spread Bench",
+          "baselines": [
+            "Baseline"
+          ]
+        },
+        {
+          "name": "CSTS",
+          "configuration": "Control Section Test Station"
+        },
+        {
+          "name": "Bench 517",
+          "configuration": "DRFP Spread"
+        }
+      ]
+    },
+    {
+      "code": "INTL",
+      "name": "INTL Lab",
+      "benches": [
+        {
+          "name": "Bench A",
+          "configuration": "Short-round"
+        },
+        {
+          "name": "Bench B",
+          "configuration": "Short-round"
+        },
+        {
+          "name": "Bench C",
+          "configuration": "GIE Test Station"
+        }
+      ]
+    },
+    {
+      "code": "WOSA",
+      "name": "WOSA Lab",
+      "benches": [
+        {
+          "name": "Lab Bench 1",
+          "configuration": "CSIF CCA Development Bench"
+        },
+        {
+          "name": "Lab Bench 2",
+          "configuration": "ACME Bench"
+        },
+        {
+          "name": "Lab Bench 3",
+          "configuration": "ACME Bench"
+        },
+        {
+          "name": "Lab Bench 4",
+          "configuration": "CSMB CCA Development Bench"
+        },
+        {
+          "name": "Lab Bench 5",
+          "configuration": "GSMB CCA Development Bench"
+        },
+        {
+          "name": "Lab Bench 6",
+          "configuration": "GP CCA Development Bench"
+        },
+        {
+          "name": "Lab Bench 7",
+          "configuration": "Automated Test Development Station"
+        },
+        {
+          "name": "Lab Bench 8",
+          "configuration": "GIE Test Adapter CCA Development Bench"
+        },
+        {
+          "name": "Lab Bench 9",
+          "configuration": "CSIF Test Adapter CCA Development Bench"
+        },
+        {
+          "name": "Lab Bench 10",
+          "configuration": "GIE CCA Development Bench"
+        },
+        {
+          "name": "Lab Bench 11",
+          "configuration": "SW Development Bench"
+        },
+        {
+          "name": "Lab Bench 12",
+          "configuration": "SW/Post-processing Bench"
+        },
+        {
+          "name": "Lab Bench 13",
+          "configuration": "Workstation"
+        }
+      ]
+    }
+  ],
+  "sampleEquipment": [
+    {
+      "lab": "ENGINEERING",
+      "name": "Sample equipment A",
+      "configuration": "Placeholder: replace with real specialty equipment"
+    },
+    {
+      "lab": "ENGINEERING",
+      "name": "Sample equipment B",
+      "configuration": "Placeholder: replace with real specialty equipment"
+    }
+  ],
+  "sampleOperationalStatus": [
+    {
+      "lab": "NR-SIAW-COLL",
+      "bench": "Bench 6",
+      "status": "pmc",
+      "note": "Sample: GP card on order"
+    },
+    {
+      "lab": "NR-AP-104",
+      "bench": "104D",
+      "status": "nmc",
+      "note": "Sample: power supply fault, repair scheduled"
+    },
+    {
+      "lab": "BALTIMORE",
+      "bench": "ARK-78C",
+      "status": "pmc",
+      "note": "Sample: one SSE channel down"
+    },
+    {
+      "lab": "AARGM-ER",
+      "bench": "Bench 404",
+      "status": "pmc",
+      "note": "Sample: adapter cable degraded"
+    },
+    {
+      "lab": "ENGINEERING",
+      "bench": "Bench 366",
+      "status": "nmc",
+      "note": "Sample: awaiting replacement chassis"
+    },
+    {
+      "lab": "WOSA",
+      "bench": "Lab Bench 9",
+      "status": "pmc",
+      "note": "Sample: test adapter firmware out of date"
+    }
+  ]
+}
